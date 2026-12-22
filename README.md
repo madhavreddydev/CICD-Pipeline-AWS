@@ -254,7 +254,7 @@ This project is licensed under MIT License - see LICENSE file for details.
 
 D.Madhav Reddy
 
-## 📞 +91 9392211630
+## 📞 Drop a msg 
 
 For issues and questions, create an issue in GitHub repository.
 
